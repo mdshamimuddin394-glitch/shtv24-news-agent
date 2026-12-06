@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SHTV24 NEWS</title>
 <style>body{font-family:sans-serif;margin:0;background:#f2f2f2}header{background:#cc0000;color:#fff;padding:20px;text-align:center}.live{background:#111;color:#fff;padding:10px;text-align:center}.card{background:#fff;margin:15px;padding:18px;border-radius:12px}.card h2{color:#cc0000}.btn{background:#cc0000;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block}footer{text-align:center;color:#888;padding:20px}.social{text-align:center;background:#fff;margin:15px;padding:20px;border-radius:12px}.social a{color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;display:inline-block;margin:5px;font-weight:bold}</style></head>
 <body>
