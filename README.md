@@ -1,8 +1,8 @@
- # SHTV24 NEWS
+# SHTV24 NEWS
 
 > ফেঞ্চুগঞ্জ | সিলেট | বাংলাদেশ - সবার আগে, সবার কাছে
 
-🔴 [এখনই LIVE দেখুন](https://www.youtube.com/@SHTV24NEWSBD)
+🔴 [এখনই LIVE দেখুন](https://www.youtube.com/@SHTV24NEWSBD/videos)
 
 ---
 
@@ -23,7 +23,7 @@
 ## 🔥 Follow করুন
 
 📘 [Facebook](https://www.facebook.com/share/19tQhRKQhM/)
-▶️ [YouTube](https://www.youtube.com/@SHTV24NEWSBD)
+▶️ [YouTube](https://www.youtube.com/@SHTV24NEWSBD/videos)
 𝕏 [Twitter](https://x.com/SHTV24NEWSBD)
 🎵 [TikTok](https://www.tiktok.com/@shtv24news)
 📸 [Instagram](https://www.instagram.com/shtv24newsbd/)
@@ -33,7 +33,7 @@
 
 ### 📱 আমাদের অ্যাপ
 
-<a href="https://www.youtube.com/@SHTV24NEWSBD">
+<a href="https://www.youtube.com/@SHTV24NEWSBD/videos">
 <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 <a href="https://www.facebook.com/share/19tQhRKQhM/">
