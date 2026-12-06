@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHTV24 NEWS - Md Shamim Uddin</title>
+<title>SHTV24 NEWS - Md Samim Uddin</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Hind Siliguri,Arial,sans-serif}
 body{background:#0f0f0f;color:#fff;padding:15px}
@@ -89,4 +89,19 @@ SHTV24 NEWS © 2026 | Made by Md Shamim Uddin
 </div>
 
 </body>
-</html>
+</html># 📺 SHTV24 NEWS
+
+Md Shamim Uddin | Sylhet, Bangladesh
+
+3.07K Subscribers | 664 Videos
+
+▶️ [ভিডিওটা YouTube-এ দেখুন](https://youtu.be/26x5ki0gY8Y?si=e_aIscvHsw2vIW8x)
+
+🔔 [SHTV24 NEWS চ্যানেল Subscribe করুন](https://youtube.com/@shtv24newsbd?si=_9Aa3cSQzQPoXtmR)
+
+💰 [PayPal - Pay Now](https://paypal.me/mdshamimuddin394)
+
+## 📁 আমার সব প্রজেক্ট
+- 👻 [Haunted Sylhet](https://mdshamimuddin394-glitch.github.io/haunted-sylhet/)
+- 🏠 [Sopno Bari](https://mdshamimuddin394-glitch.github.io/sopno-bari/)
+- 🥞 [Pitha Utsob](https://mdshamimuddin394-glitch.github.io/pitha-utsob/)
