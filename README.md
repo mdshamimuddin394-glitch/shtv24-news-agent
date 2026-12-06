@@ -19,6 +19,7 @@ body{background:#0f0f0f;color:#fff;font-family:Arial;padding:15px;text-align:cen
 <div class="header">
 <h1>📺 SHTV24 NEWS</h1>
 <p>Md Shamim Uddin | Sylhet</p>
+<p>SHTV24 News Agent - AI diye khobor lekha ekhon 1 click e!</p>
 </div>
 
 <div class="video">
