@@ -1,17 +1,52 @@
-!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SHTV24 NEWS</title>
-<style>body{font-family:sans-serif;margin:0;background:#f2f2f2}header{background:#cc0000;color:#fff;padding:20px;text-align:center}.live{background:#111;color:#fff;padding:10px;text-align:center}.card{background:#fff;margin:15px;padding:18px;border-radius:12px}.card h2{color:#cc0000}.btn{background:#cc0000;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block}footer{text-align:center;color:#888;padding:20px}.social{text-align:center;background:#fff;margin:15px;padding:20px;border-radius:12px}.social a{color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;display:inline-block;margin:5px;font-weight:bold}</style></head>
-<body>
-<header><h1>SHTV24 NEWS</h1><p>সিলেটের খবর | Fenchuganj, Sylhet</p></header>
-<div class="live">🔴 LIVE | 12 Platforms | 47,826 Views</div>
-<div class="card"><h2>🍵 চা বাগানের গল্প</h2><p>ফেঞ্চুগঞ্জের চা বাগানে নতুন সম্ভাবনা।</p></div>
-<div class="card"><h2>📰 ফেঞ্চুগঞ্জে নতুন উন্নয়ন</h2><p>SHTV24-র সরাসরি সম্প্রচারে দেখুন এলাকার সর্বশেষ খবর।</p></div>
-<div class="social"><h3>🔥 Follow করুন</h3>
-<a href="https://facebook.com/shtv24" style="background:#1877F2">📘 Facebook</a>
-<a href="https://youtube.com/@shtv24" style="background:#FF0000">▶️ YouTube</a>
-<a href="https://x.com/shtv24" style="background:#000">𝕏 Twitter</a>
-<a href="https://tiktok.com/@shtv24" style="background:#111">🎵 TikTok</a>
-<br><br><a class="btn" href="https://youtu.be/26x5ki0gY8Y">▶️ Demo Video দেখুন</a>
-</div>
-<footer>© 2026 SHTV24 - Fenchuganj, Sylhet</footer>
-</body></html>
+# SHTV24 NEWS
+
+> ফেঞ্চুগঞ্জ | সিলেট | বাংলাদেশ - সবার আগে, সবার কাছে
+
+🔴 [এখনই LIVE দেখুন](https://www.youtube.com/@SHTV24NEWSBD)
+
+---
+
+## 📰 আজকের প্রধান খবর
+
+### 🎮 আমাদের গেম - Chai Catch
+আমাদের নতুন গেম খেলুন!
+👉 [গেম খেলুন](https://mdshamimuddin394-glitch.github.io/chai-catch/)
+
+### 🏏 খেলাধুলা
+সিলেটের খেলার সব খবর
+
+### 🌧️ আবহাওয়া - ফেঞ্চুগঞ্জ
+ফেঞ্চুগঞ্জের আজকের আবহাওয়া
+
+---
+
+## 🔥 Follow করুন
+
+📘 [Facebook](https://www.facebook.com/share/19tQhRKQhM/)
+▶️ [YouTube](https://www.youtube.com/@SHTV24NEWSBD)
+𝕏 [Twitter](https://x.com/SHTV24NEWSBD)
+🎵 [TikTok](https://www.tiktok.com/@shtv24news)
+📸 [Instagram](https://www.instagram.com/shtv24newsbd/)
+✈️ [Telegram](https://t.me/shtv24newsbd)
+
+---
+
+### 📱 আমাদের অ্যাপ
+
+<a href="https://www.youtube.com/@SHTV24NEWSBD">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+</a>
+<a href="https://www.facebook.com/share/19tQhRKQhM/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+</a>
+<a href="https://x.com/SHTV24NEWSBD">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+</a>
+<a href="https://www.tiktok.com/@shtv24news">
+<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
+</a>
+
+---
+
+© 2026 SHTV24 NEWS | Fenchuganj, Sylhet
+Made with ❤️ in Bangladesh
