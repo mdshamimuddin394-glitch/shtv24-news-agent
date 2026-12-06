@@ -1,4 +1,4 @@
-# SHTV24 NEWS
+ # SHTV24 NEWS
 
 > ফেঞ্চুগঞ্জ | সিলেট | বাংলাদেশ - সবার আগে, সবার কাছে
 
@@ -49,4 +49,4 @@
 ---
 
 © 2026 SHTV24 NEWS | Fenchuganj, Sylhet
-Made with ❤️  in Bangladesh
+Made with ❤️ in Bangladesh
