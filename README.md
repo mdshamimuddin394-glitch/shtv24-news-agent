@@ -29,4 +29,4 @@
 
 ---
 
-© 2026 SHTV24 NEWS | Fenchuganj, Sylhet
+© 2026 SHTV 24 NEWS | Sylhet
